@@ -1,0 +1,26 @@
+# Compiled objects and executables
+*.o
+*.obj
+*.out
+*.exe
+*.dSYM/
+a.out
+*_test
+
+# Build-system directories
+build/
+Build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
